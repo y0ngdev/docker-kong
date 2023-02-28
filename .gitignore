@@ -4,3 +4,5 @@ kong-build-tools
 kong
 *.bak
 submit
+config.bat
+node_modules
