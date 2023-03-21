@@ -7,3 +7,5 @@ submit
 **/*.deb
 **/*.rpm
 **/*.apk
+config.bat
+node_modules
